@@ -1,1 +1,2 @@
-# ag-build-86c90b8fc54f1385
+# Beauty Buffer
+VST3 plugin — built with Archergate
